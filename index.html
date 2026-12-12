@@ -171,6 +171,17 @@ h2.gigante{font-size:clamp(3.4rem,9.5vw,9rem)}
 .invita-oscar p{margin:0;max-width:60ch;font-size:16px;line-height:1.5}
 
 /* Clientes */
+.resenas{padding-block:clamp(40px,6vw,88px)}
+.resenas .titulo{font-family:var(--mano);font-size:26px;margin:0 0 24px;transform:rotate(-2deg);display:inline-block}
+.citas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.cita{margin:0;background:var(--tarjeta);border:1px solid var(--tinta);padding:22px 22px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.cita p{margin:0;font-size:16px;line-height:1.5}
+.cita-pie{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}
+.cita-pie b{color:var(--luz);font-weight:500;letter-spacing:.12em;margin-right:6px}
+.resenas-pie{margin:22px 0 0;font-family:var(--display);font-weight:500;font-size:19px;text-transform:uppercase;letter-spacing:.03em}
+.resenas-pie a{color:inherit;text-decoration:none;border-bottom:1px solid var(--tinta);padding-bottom:2px}
+.resenas-pie span{color:var(--luz)}
+@media (max-width:900px){.citas{grid-template-columns:1fr;gap:12px}}
 .clientes{padding-block:clamp(48px,7vw,96px)}
 .clientes .titulo{font-family:var(--mano);font-size:26px;margin:0 0 28px;transform:rotate(-2deg);display:inline-block}
 .mesa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:12px 4% 24px}
@@ -505,6 +516,17 @@ footer{margin-left:var(--lateral);padding:20px clamp(16px,3vw,40px);display:flex
       <div class="ficha">Mahou</div>
       <div class="ficha">Aquí podría estar tu proyecto</div>
     </div>
+  </section>
+
+  <!-- ✏️ EDITA AQUÍ: RESEÑAS. Texto literal de las reseñas de Google, sin nombres. Cada <blockquote class="cita"> es una reseña -->
+  <section class="resenas" data-nota="no lo decimos nosotros">
+    <p class="titulo">Lo que dicen de nosotros</p>
+    <div class="citas">
+      <blockquote class="cita"><p>«Son grandes profesionales, con un excelente nivel técnico, mucha creatividad y, sobre todo, un trato cercano y súper agradable. Da gusto trabajar con un equipo que entiende lo que necesitas y cuida cada detalle.»</p><div class="cita-pie"><b>★★★★★</b>Reseña en Google</div></blockquote>
+      <blockquote class="cita"><p>«Todo perfecto, muy atentos y siempre siguiendo las indicaciones. Volveré a contratar sus servicios. 10/10»</p><div class="cita-pie"><b>★★★★★</b>Reseña en Google</div></blockquote>
+      <blockquote class="cita"><p>«Excelente disposición y disponibilidad. Muy profesionales, creativos y entregan productos de buena calidad.»</p><div class="cita-pie"><b>★★★★★</b>Reseña en Google</div></blockquote>
+    </div>
+    <p class="resenas-pie"><a href="https://search.google.com/local/reviews?placeid=ChIJn_D5A2WLXqkRTqfU9GpG0UI" target="_blank" rel="noopener"><span>★</span> 5,0 en Google · Ver todas las reseñas →</a></p>
   </section>
 
   <!-- ✏️ EDITA AQUÍ: PUBLI CON IA. Vídeo en bucle y sin sonido: img/publi-ia.mp4 (ordenador), img/publi-ia-720.mp4 (móvil), imagen fija img/publi-ia.jpg. En YouTube: https://youtu.be/w2ZCwIAzixA -->
