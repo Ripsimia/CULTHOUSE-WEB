@@ -448,6 +448,20 @@ footer{margin-left:var(--lateral);padding:20px clamp(16px,3vw,40px);display:flex
     </div>
   </section>
 
+  <!-- ✏️ EDITA AQUÍ: CLIENTES. Cada <div class="ficha"> es una tarjeta. La última (negra) es «Aquí podría estar tu proyecto» -->
+  <section class="clientes" data-nota="gente que ya confió en nosotros">
+    <p class="titulo">¿Con quién hemos trabajado?</p>
+    <div class="mesa">
+      <div class="ficha">Roche</div>
+      <div class="ficha"><img src="img/clientes/caixaforum.svg" alt="CaixaForum" loading="lazy"></div>
+      <div class="ficha">Ministerio de Sanidad</div>
+      <div class="ficha"><img src="img/clientes/accion-cultural-espanola.png" alt="Acción Cultural Española" loading="lazy"></div>
+      <div class="ficha"><img src="img/clientes/atresplayer.svg" alt="ATRESplayer" loading="lazy"></div>
+      <div class="ficha"><img src="img/clientes/mahou.svg" alt="Mahou" loading="lazy"></div>
+      <div class="ficha">Aquí podría estar tu proyecto</div>
+    </div>
+  </section>
+
   <!-- ✏️ EDITA AQUÍ: SERVICIOS. Cada <li> de "serv-grid" es un servicio: nombre, frase corta y enlace a su página. Foto de la pantalla: img/proyeccion.jpg -->
   <section id="servicios">
     <div class="serv-cab">
@@ -507,19 +521,6 @@ footer{margin-left:var(--lateral);padding:20px clamp(16px,3vw,40px);display:flex
   </section>
 
 
-  <!-- ✏️ EDITA AQUÍ: CLIENTES. Cada <div class="ficha"> es una tarjeta. La última (negra) es «Aquí podría estar tu proyecto» -->
-  <section class="clientes" data-nota="gente que ya confió en nosotros">
-    <p class="titulo">¿Con quién hemos trabajado?</p>
-    <div class="mesa">
-      <div class="ficha">Roche</div>
-      <div class="ficha"><img src="img/clientes/caixaforum.svg" alt="CaixaForum" loading="lazy"></div>
-      <div class="ficha">Ministerio de Sanidad</div>
-      <div class="ficha"><img src="img/clientes/accion-cultural-espanola.png" alt="Acción Cultural Española" loading="lazy"></div>
-      <div class="ficha"><img src="img/clientes/atresplayer.svg" alt="ATRESplayer" loading="lazy"></div>
-      <div class="ficha"><img src="img/clientes/mahou.svg" alt="Mahou" loading="lazy"></div>
-      <div class="ficha">Aquí podría estar tu proyecto</div>
-    </div>
-  </section>
 
   <!-- ✏️ EDITA AQUÍ: RESEÑAS. Texto literal de las reseñas de Google, sin nombres. Cada <blockquote class="cita"> es una reseña -->
   <section class="resenas" data-nota="no lo decimos nosotros">
@@ -532,34 +533,6 @@ footer{margin-left:var(--lateral);padding:20px clamp(16px,3vw,40px);display:flex
     <p class="resenas-pie"><a href="https://search.google.com/local/reviews?placeid=ChIJn_D5A2WLXqkRTqfU9GpG0UI" target="_blank" rel="noopener"><span>★</span> 5,0 en Google · Ver todas las reseñas →</a></p>
   </section>
 
-  <!-- ✏️ EDITA AQUÍ: PUBLI CON IA. Vídeo en bucle y sin sonido: img/publi-ia.mp4 (ordenador), img/publi-ia-720.mp4 (móvil), imagen fija img/publi-ia.jpg. En YouTube: https://youtu.be/w2ZCwIAzixA -->
-  <section id="publi-ia" data-nota="¿cuánto costaría rodar esto de verdad? te sorprendería">
-    <h2 class="gigante">Publi con IA</h2>
-    <p class="ia-claim">Rodar lo imposible ya no exige un presupuesto imposible.</p>
-    <div class="ia-video">
-      <video id="video-ia" autoplay muted loop playsinline preload="metadata" poster="img/publi-ia.jpg" aria-label="Secuencia de publicidad creada con IA por CULTHOUSE">
-        <source src="img/publi-ia-720.mp4" type="video/mp4" media="(max-width: 900px)">
-        <source src="img/publi-ia.mp4" type="video/mp4">
-      </video>
-      <button type="button" class="ia-sonido" id="ia-sonido" aria-pressed="false">Con sonido</button>
-    </div>
-    <div class="ia-texto">
-      <p class="ia-grande">Combinamos rodaje real, inteligencia artificial y entornos virtuales para desarrollar producciones que, con métodos tradicionales, podrían requerir más tiempo, localizaciones y presupuesto.</p>
-      <p>Rodamos a personas reales en nuestro estudio y creamos con IA todo lo demás: escenarios, efectos, mundos enteros.</p>
-    </div>
-    <ul class="ia-puntos">
-      <li><strong>Menos rodaje, menos presupuesto.</strong> Un día de estudio en lugar de una semana de localizaciones.</li>
-      <li><strong>Escenarios imposibles.</strong> Si se puede imaginar, se puede rodar.</li>
-      <li><strong>Listo en unos días.</strong></li>
-    </ul>
-    <div class="rejilla rejilla-ia">
-      <a class="obra con-foto" style="--img:url(img/making-of-alicia.jpg)" href="#making-of" data-abre="making-of"><span class="sello">Croma + IA + Gaussian Splatting</span><h3>País de las Maravillas.<span>Rodaje en plató con croma y escenario creado con IA y Gaussian Splatting</span></h3><span class="ver-proceso">Ver en grande</span></a>
-    </div>
-    <p class="ia-cta"><span class="mano">¿ya te lo estás imaginando?</span>
-      <a class="btn btn-lleno btn-grande solo-pc" href="#puerta" data-puerta>Llama a la puerta</a>
-      <a class="btn btn-lleno btn-grande solo-movil" href="https://wa.me/34651129062?text=Hola%2C%20me%20interesa%20la%20publi%20con%20IA" target="_blank" rel="noopener">Cuéntanos tu idea por WhatsApp</a>
-    </p>
-  </section>
 
 
   <!-- ✏️ EDITA AQUÍ: CÓMO TRABAJAMOS. Cuatro pasos: cambia el título <h3> y el texto <p> de cada uno -->
